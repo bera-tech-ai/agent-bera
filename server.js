@@ -216,7 +216,7 @@ const extractUrl = (v, depth = 0) => {
     return null;
   }
   if (typeof v !== 'object' || Array.isArray(v)) return null;
-  for (const k of ['url', 'liveUrl', 'domain', 'host', 'deployment']) {
+  for (const k of ['publicUrl', 'url', 'liveUrl', 'domain', 'host', 'deployment']) {
     const u = extractUrl(v[k], depth + 1);
     if (u) return u;
   }
