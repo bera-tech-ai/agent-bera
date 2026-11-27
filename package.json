@@ -1,0 +1,8 @@
+{
+  "name": "agent-bera",
+  "version": "1.0.0",
+  "description": "Agent Bera — describe what you want in plain language; the agent builds it and publishes it live on BeraHost.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "MIT"
+}
